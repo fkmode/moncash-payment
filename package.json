@@ -1,0 +1,20 @@
+{
+  "name": "moncash-payment",
+  "version": "1.0.0",
+  "description": "Simple module Node.js pour MonCash Payment (non-officiel)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "keywords": ["moncash", "payment", "haiti"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
+
